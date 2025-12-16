@@ -1,0 +1,68 @@
+/* Remove margens e espaçamentos padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(fundoACADEMIA.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Caixa central da calculadora */
+.container {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+}
+
+/* Título principal */
+.container h1 {
+    margin-bottom: 20px;
+}
+
+/* Estilo dos inputs */
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Estilo do botão */
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse no botão */
+button:hover {
+    background-color: #43a047;
+}
+
+/* Parágrafos de resultado */
+p {
+    margin-top: 15px;
+    font-weight: bold;
+}
